@@ -1,0 +1,2 @@
+Welcome to the DistortionVST wiki!
+I made this on visual studio using the JUCE library for C++. Feel free to use this code however you like it. The if you want to build this project you will need to install the latest JUCE library and build from the plugin processor.cpp
